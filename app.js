@@ -33,12 +33,6 @@ document.documentElement.classList.remove("no-js");
     });
   }
 
-  // Тур по экранам: метки ставятся по координатам из data-x/data-y (в процентах от снимка)
-  document.querySelectorAll(".pin").forEach(function (x) {
-    x.style.left = x.getAttribute("data-x") + "%";
-    x.style.top = x.getAttribute("data-y") + "%";
-  });
-
   // Вкладки экранов
   var tabs = document.querySelectorAll(".tabs [role=tab]");
   if (!tabs.length) return;
@@ -67,17 +61,4 @@ document.documentElement.classList.remove("no-js");
   var start = location.hash.slice(1);
   show(document.getElementById(start) && document.getElementById(start).classList.contains("panel") ? start : tabs[0].getAttribute("aria-controls"));
 
-  document.querySelectorAll(".panel").forEach(function (p) {
-    var pins = p.querySelectorAll(".pin");
-    var items = p.querySelectorAll(".steps li");
-    function mark(k) {
-      pins.forEach(function (x, j) { x.classList.toggle("on", j === k); });
-      items.forEach(function (x, j) { x.classList.toggle("on", j === k); });
-    }
-    pins.forEach(function (x, j) {
-      x.addEventListener("click", function () { mark(j); items[j] && items[j].scrollIntoView({ block: "nearest", behavior: "smooth" }); });
-      x.addEventListener("mouseenter", function () { mark(j); });
-    });
-    items.forEach(function (x, j) { x.addEventListener("mouseenter", function () { mark(j); }); });
-  });
 })();

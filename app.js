@@ -2,8 +2,8 @@
 // Пустая строка — кнопка остаётся с подписью «Скоро в RuStore».
 var RUSTORE = {
   free: "",
-  lite: "",
-  ai: ""
+  lite: "https://www.rustore.ru/catalog/app/app.dictum.offline.lite",
+  ai: "https://www.rustore.ru/catalog/app/app.dictum.offline.ai"
 };
 
 document.documentElement.classList.remove("no-js");

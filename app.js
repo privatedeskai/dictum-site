@@ -1,7 +1,7 @@
 // Ссылки на приложения в RuStore — единственное место, где их нужно вписать, когда приложения опубликуют.
 // Пустая строка — кнопка остаётся с подписью «Скоро в RuStore».
 var RUSTORE = {
-  free: "",
+  free: "https://www.rustore.ru/catalog/app/app.dictum.offline",
   lite: "https://www.rustore.ru/catalog/app/app.dictum.offline.lite",
   ai: "https://www.rustore.ru/catalog/app/app.dictum.offline.ai"
 };

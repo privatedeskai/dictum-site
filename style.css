@@ -237,3 +237,5 @@ a[href^="mailto:"] { white-space: nowrap; }
   .doc table.stack td:first-child::before { content: none; }
 }
 .table-wrap + p { margin-top: 1em; }
+
+.shot.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }

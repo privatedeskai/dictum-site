@@ -45,33 +45,34 @@
 <div><h2>Список заметок</h2><p>Главный экран. Последние изменённые заметки сверху: заголовок, начало текста, маркеры и время.</p><ul class="feat"><li><b>Меню</b> слева вверху: заметки, архив, корзина, «Как пользоваться», настройки.</li><li><b>Поиск</b> по тексту заметок и по маркерам.</li><li><b>Фильтр и порядок</b> — справа вверху.</li><li><b>Дописать голосом</b> в последнюю заметку можно прямо со значка приложения.</li></ul></div>
 </div>
 <div class="panel" id="record" role="tabpanel" aria-labelledby="t-record" hidden>
-<div class="shot"><img class="shot-img" src="/img/record.png" alt="Идёт запись: в заметке появляется продиктованный текст, рядом панель с таймером, крестиком и волной" width="760" height="1380" loading="lazy" decoding="async"></div>
-<div><h2>Запись</h2><p>Говорите обычным голосом. Если замолчать, запись закончится сама; закончить можно и словом «готово».</p><ol class="steps"><li><b>Время записи</b>.</li><li><b>Панель записи</b>: крестик — отменить запись, волна показывает, что голос слышен; касание волны — закончить запись.</li><li><b>Текст</b> появляется по мере речи, знаки препинания ставятся сами.</li><li><b>Отменить</b> последнее изменение (рядом — «Повторить»).</li></ol></div>
+<div class="shot"><img class="shot-img" src="/img/s-record.webp" alt="Идёт запись: рядом с текстом заметки панель с таймером, крестиком и волной, внизу клавиатура Dictum" width="760" height="1210" loading="lazy" decoding="async"></div>
+<div><h2>Запись</h2><p>Говорите обычным голосом. Если замолчать, запись закончится сама; закончить можно и словом «готово».</p><ol class="steps"><li><b>Время записи</b>.</li><li><b>Панель записи</b>: крестик — отменить запись, волна показывает, что голос слышен; касание волны — закончить запись.</li><li><b>Текст</b> вставится целиком, когда закончите запись, знаки препинания ставятся сами. Можно вставлять и после каждой паузы: «Настройки → Диктовка».</li><li><b>Отменить</b> последнее изменение (рядом — «Повторить»).</li></ol></div>
 </div>
 <div class="panel" id="note" role="tabpanel" aria-labelledby="t-note" hidden>
 <div class="shot"><img class="phone" src="/img/v149-markers.webp" alt="Заметка «Ремонт кухни» с заголовком, датой и маркерами «Дом» и «Ремонт»" width="600" height="1067" loading="lazy" decoding="async"></div>
 <div><h2>Заметка с заголовком и маркерами</h2><p>Заметку можно дописывать голосом и с клавиатуры. Сохраняется сама.</p><ul class="feat"><li><b>Заголовок</b> — отдельной строкой вверху.</li><li><b>Маркеры</b> вроде «Дом» или «Работа», чтобы быстро находить заметки.</li><li><b>Отменить и повторить</b>, копировать, удалить — на панели сверху.</li><li><b>Микрофон</b> — продиктовать продолжение.</li></ul></div>
 </div>
-<div class="panel noshot" id="check" role="tabpanel" aria-labelledby="t-check" hidden>
+<div class="panel" id="check" role="tabpanel" aria-labelledby="t-check" hidden>
+<div class="shot two"><img class="phone" src="/img/s-checklist.webp" alt="Чек-лист покупок в заметке: пункт «яблоки» отмечен галочкой" width="600" height="1206" loading="lazy" decoding="async"><img class="phone" src="/img/s-find.webp" alt="Поиск внутри заметки по буквам «плитк»: найдено два места, стрелки ведут вперёд и назад" width="600" height="1206" loading="lazy" decoding="async"></div>
 <div><h2>Чек-лист и поиск внутри заметки</h2><p>Обе команды — в меню заметки, кнопка с тремя точками.</p><ul class="feat"><li><b>Чек-лист</b>: пункты можно отмечать по мере выполнения.</li><li><b>Найти в заметке</b>: переход по найденным местам вперёд и назад.</li></ul></div>
 </div>
 <div class="panel" id="markers" role="tabpanel" aria-labelledby="t-markers" hidden>
-<div class="shot"><img class="shot-img" src="/img/markers.png" alt="Окно маркеров: поле «Новый маркер» с микрофоном, недавние и все маркеры заметки" width="760" height="1380" loading="lazy" decoding="async"></div>
-<div><h2>Маркеры</h2><p>Маркеры — это метки вроде «Работа», «Дом», «Поездка». По ним удобно искать.</p><ol class="steps"><li><b>Новый маркер</b>: напишите название.</li><li><b>Микрофон</b> — назвать маркер голосом.</li><li><b>Недавние</b> — одно касание, и маркер добавлен.</li><li><b>Все маркеры</b> заметки отмечены галочкой.</li></ol></div>
+<div class="shot"><img class="shot-img" src="/img/s-markers.webp" alt="Заметка с маркерами «дом» и «ремонт», рядом кнопка «Добавить маркер»" width="760" height="1210" loading="lazy" decoding="async"></div>
+<div><h2>Маркеры</h2><p>Маркеры — это метки вроде «Работа», «Дом», «Поездка». По ним удобно искать.</p><ol class="steps"><li><b>Маркеры заметки</b> — над текстом.</li><li><b>Крестик</b> — убрать маркер с заметки.</li><li><b>Добавить маркер</b>: напишите название, скажите его или выберите из прежних.</li></ol></div>
 </div>
 <div class="panel" id="search" role="tabpanel" aria-labelledby="t-search" hidden>
-<div class="shot"><img class="shot-img" src="/img/search.png" alt="Поиск по слову «ремонт»: найдена заметка, слово выделено" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-search.webp" alt="Поиск по слову «встреча»: найдена заметка, слово выделено" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Поиск</h2><p>Поиск работает сразу, по мере ввода, и без интернета.</p><ol class="steps"><li><b>Строка поиска</b>: слова или маркеры.</li><li><b>Найденное слово</b> выделено в тексте.</li><li><b>Крестик</b> — очистить строку.</li><li><b>Порядок и фильтры</b>.</li><li><b>Маркеры</b> найденной заметки.</li></ol></div>
 </div>
 <div class="panel" id="menu" role="tabpanel" aria-labelledby="t-menu" hidden>
-<div class="shot"><img class="shot-img" src="/img/menu.png" alt="Боковое меню: Заметки, Архив, Корзина, Как пользоваться, Настройки" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-menu.webp" alt="Боковое меню: Заметки, Архив, Корзина, Как пользоваться, Настройки" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Меню</h2><p>Открывается кнопкой с тремя полосками в левом верхнем углу.</p><ol class="steps"><li><b>Заметки</b> — все текущие.</li><li><b>Архив</b> — убранные с глаз, но сохранённые.</li><li><b>Корзина</b> — удалённые; вернуть можно в течение 30 дней.</li><li><b>Как пользоваться</b> — короткая инструкция.</li><li><b>Настройки</b>.</li></ol></div>
 </div>
 <div class="panel noshot" id="howto" role="tabpanel" aria-labelledby="t-howto" hidden>
 <div><h2>Как пользоваться</h2><p>Инструкция простыми словами прямо в приложении: меню ≡ → «Как пользоваться». В ней — первая заметка, диктовка в других приложениях, голосовые команды, защита и перенос заметок.</p></div>
 </div>
 <div class="panel" id="settings2" role="tabpanel" aria-labelledby="t-settings2" hidden>
-<div class="shot"><img class="shot-img" src="/img/settings2.png" alt="Настройки: AI, Оформление, Язык приложения, Блокировка, Резервная копия, Сохранить заметки текстом" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-settings2.webp" alt="Настройки: AI, Оформление, Язык приложения, Блокировка, Резервная копия, Сохранить заметки текстом" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Вид и защита</h2><p>Вторая половина настроек.</p><ol class="steps"><li><b>Результат AI</b> — что делать с готовым результатом (только в версии AI).</li><li><b>Сигнал о готовности AI</b> — звук и вибрация (только в версии AI).</li><li><b>Оформление</b>: тема, шрифт, размер текста, цвета.</li><li><b>Язык приложения</b>.</li><li><b>Блокировка</b> кодом и отпечатком.</li><li><b>Резервная копия</b> — в файл под вашим паролем.</li><li><b>Сохранить заметки текстом</b> — одним файлом, без пароля.</li></ol></div>
 </div>
 <div class="panel" id="lock" role="tabpanel" aria-labelledby="t-lock" hidden>
@@ -82,33 +83,36 @@
 <div class="shot"><img class="phone" src="/img/v149-app.webp" alt="Голосовой ввод в другом приложении: кнопка микрофона и клавиатура Dictum под полем с текстом «Встреча с подрядчиком»" width="600" height="1067" loading="lazy" decoding="async"></div>
 <div><h2>Ввод в любом приложении</h2><p>Мессенджер, почта, браузер, календарь: откройте клавиатуру Dictum, нажмите на микрофон и говорите.</p><ul class="feat"><li>Текст появляется там, где стоит курсор, с точками и запятыми.</li><li>В полях паролей микрофона нет.</li></ul></div>
 </div>
-<div class="panel noshot" id="commands" role="tabpanel" aria-labelledby="t-commands" hidden>
+<div class="panel" id="commands" role="tabpanel" aria-labelledby="t-commands" hidden>
+<div class="shot"><img class="phone" src="/img/s-commands.webp" alt="Экран «Что можно сказать»: команды для знаков препинания и правки текста" width="600" height="1206" loading="lazy" decoding="async"></div>
 <div><h2>Что можно сказать</h2><p>Список голосовых команд прямо в приложении: «Настройки → Диктовка → Что можно сказать». Он же — на странице <a href="/commands.html">Голосовые команды</a>.</p></div>
 </div>
 <div class="panel" id="languages" role="tabpanel" aria-labelledby="t-languages" hidden>
 <div class="shot"><img class="phone" src="/img/v149-langs.webp" alt="Окно «Мои языки»: список языков диктовки" width="600" height="1067" loading="lazy" decoding="async"></div>
 <div><h2>Мои языки</h2><p>«Настройки → Мои языки». Отметьте от 1 до 3 языков, на которых диктуете. Язык речи распознаётся сам.</p><ul class="feat"><li>Всего 20 языков.</li><li>Если языков больше одного, кнопка с кодом языка (RU, EN…) переключает их по кругу.</li></ul></div>
 </div>
-<div class="panel noshot" id="hotkey" role="tabpanel" aria-labelledby="t-hotkey" hidden>
+<div class="panel" id="hotkey" role="tabpanel" aria-labelledby="t-hotkey" hidden>
+<div class="shot"><img class="phone" src="/img/s-hotkey.webp" alt="Настройки диктовки: переключатель «Запуск кнопкой громкости» включён" width="600" height="1206" loading="lazy" decoding="async"></div>
 <div><h2>Запуск кнопкой громкости</h2><p>Удерживайте «громкость вниз», чтобы диктовать. Короткое нажатие меняет громкость как обычно. Включается в «Настройки → Диктовка». В других приложениях работает с клавиатурой Dictum.</p></div>
 </div>
 <div class="panel" id="keyboard" role="tabpanel" aria-labelledby="t-keyboard" hidden>
-<div class="shot"><img class="shot-img" src="/img/keyboard.png" alt="Клавиатура Dictum открыта под текстом заметки, справа кнопка микрофона" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-keyboard.webp" alt="Клавиатура Dictum открыта под текстом заметки: подсказки «во к», «вокзала», «вокруг», справа кнопка микрофона" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Клавиатура Dictum</h2><p>Рекомендуемый способ диктовать в мессенджерах, почте и браузере: обычная клавиатура и микрофон над ней. Распознавание — на телефоне. На снимке клавиатура открыта в заметке.</p><ol class="steps"><li><b>Микрофон</b> — диктовка туда, где стоит курсор.</li><li><b>Буфер обмена</b>.</li><li><b>Подсказки слов</b>.</li><li><b>Смена языка</b> клавиатуры.</li><li><b>Пробел</b>.</li><li><b>Курсор</b> — сюда вставится текст.</li></ol></div>
 </div>
 <div class="panel" id="kbdsettings" role="tabpanel" aria-labelledby="t-kbdsettings" hidden>
-<div class="shot"><img class="shot-img" src="/img/kbdsettings.png" alt="Настройки клавиатуры: языки, исправление опечаток, подсказки слов, запоминание слов" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-kbdsettings.webp" alt="Настройки клавиатуры: языки, исправление опечаток, подсказки слов, запоминание слов" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Настройки клавиатуры</h2><p>«Настройки → Настройки клавиатуры».</p><ol class="steps"><li><b>Языки клавиатуры</b>.</li><li><b>Исправлять опечатки</b>: выключено, умеренно или активно.</li><li><b>Подсказки слов</b> над клавиатурой.</li><li><b>Запоминать мои слова</b> — только на этом телефоне.</li></ol></div>
 </div>
-<div class="panel noshot" id="kbdsetup" role="tabpanel" aria-labelledby="t-kbdsetup" hidden>
+<div class="panel" id="kbdsetup" role="tabpanel" aria-labelledby="t-kbdsetup" hidden>
+<div class="shot two"><img class="phone" src="/img/s-setup1.webp" alt="Шаг 1 из 4: включите клавиатуру Dictum, кнопка «Открыть список клавиатур»" width="600" height="1206" loading="lazy" decoding="async"><img class="phone" src="/img/s-setup2.webp" alt="Шаг 2 из 4: сделайте Dictum основной, кнопка «Выбрать клавиатуру»" width="600" height="1206" loading="lazy" decoding="async"><img class="phone" src="/img/s-setup3.webp" alt="Шаг 3 из 4: разрешите микрофон, кнопка «Разрешить»" width="600" height="1206" loading="lazy" decoding="async"><img class="phone" src="/img/s-setup4.webp" alt="Шаг 4 из 4: поле для пробы, микрофон и клавиатура Dictum" width="600" height="1206" loading="lazy" decoding="async"></div>
 <div><h2>Включение клавиатуры</h2><p>Один раз: «Настройки → Клавиатура Dictum → Включить клавиатуру Dictum», дальше приложение проведёт по шагам в настройках телефона. Android покажет стандартное предупреждение, которое появляется для любой клавиатуры.</p><p>Без клавиатуры блокнот тоже работает.</p></div>
 </div>
 <div class="panel" id="ai-buttons" role="tabpanel" aria-labelledby="t-ai-buttons" hidden>
-<div class="shot"><img class="shot-img" src="/img/ai-buttons.png" alt="Заметка с кнопками AI внизу: Кратко, План, Список дел" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-ai-buttons.webp" alt="Заметка с кнопками AI внизу: Кратко, План, Список дел" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Кнопки AI <span class="badge">Dictum AI</span></h2><p>Кнопки действий AI — под текстом заметки. Одно касание запускает обработку на телефоне.</p><ol class="steps"><li><b>Кратко</b> — главное из текста.</li><li><b>План</b> — план по тексту.</li><li><b>Список дел</b> — дела из текста. Ряд прокручивается — там есть и другие действия.</li><li><b>Выйти и исправить ошибки</b> — исправить текст и закрыть заметку.</li><li><b>Звёздочка</b> — своё задание для AI голосом или текстом.</li></ol></div>
 </div>
 <div class="panel" id="ai-progress" role="tabpanel" aria-labelledby="t-ai-progress" hidden>
-<div class="shot"><img class="shot-img" src="/img/ai-progress.png" alt="Полоса хода обработки: «Без интернета», «Кратко», проценты, крестик" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-ai-progress.webp" alt="Полоса хода обработки: «Без интернета», «Список дел», 56 %, крестик" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Ход обработки <span class="badge">Dictum AI</span></h2><p>AI работает в фоне: можно закрыть заметку и заниматься своими делами. Когда результат готов, приложение сообщит.</p><ol class="steps"><li><b>«Без интернета»</b> — обработка идёт на самом телефоне.</li><li><b>Что делается</b> и сколько готово, в процентах.</li><li><b>Крестик</b> — отменить в любой момент.</li></ol></div>
 </div>
 <div class="panel" id="ai-letter" role="tabpanel" aria-labelledby="t-ai-letter" hidden>
@@ -122,16 +126,17 @@
 <div class="panel noshot" id="ai-result" role="tabpanel" aria-labelledby="t-ai-result" hidden>
 <div><h2>Было / Стало <span class="badge">Dictum AI</span></h2><p>Результат открывается на отдельной странице с вкладками «Было» и «Стало»: при переключении остаётся то же место текста. Выберите «Заменить», «Новой заметкой» или «Отменить».</p></div>
 </div>
-<div class="panel noshot" id="ai-own" role="tabpanel" aria-labelledby="t-ai-own" hidden>
+<div class="panel" id="ai-own" role="tabpanel" aria-labelledby="t-ai-own" hidden>
+<div class="shot"><img class="phone" src="/img/s-ai-own.webp" alt="Окно «Что сделать с заметкой»: поле для запроса, примеры и готовые действия" width="600" height="1206" loading="lazy" decoding="async"></div>
 <div><h2>Свой запрос <span class="badge">Dictum AI</span></h2><p>Значок ✦ вверху заметки: скажите или напишите, что сделать с текстом, например «Сделай официальнее».</p></div>
 </div>
 <div class="panel" id="ai-setting" role="tabpanel" aria-labelledby="t-ai-setting" hidden>
-<div class="shot"><img class="shot-img" src="/img/aisetting.png" alt="Настройка «Результат AI»: спрашивать, сразу сохранять новой заметкой или сразу заменять" width="760" height="1380" loading="lazy" decoding="async"></div>
+<div class="shot"><img class="shot-img" src="/img/s-aisetting.webp" alt="Настройка «Результат AI»: спрашивать, сразу сохранять новой заметкой или сразу заменять" width="760" height="1210" loading="lazy" decoding="async"></div>
 <div><h2>Результат AI <span class="badge">Dictum AI</span></h2><p>«Настройки → Результат AI». По умолчанию приложение спрашивает.</p><ol class="steps"><li><b>Спрашивать</b> — показать, что изменилось, и дать выбрать.</li><li><b>Сразу сохранять новой заметкой</b> — ваша заметка останется как была.</li><li><b>Сразу заменять текст</b> — вернуть можно одним нажатием.</li><li><b>Важное</b> — если изменились числа, даты или суммы, результат покажут в любом случае.</li></ol></div>
 </div>
 </div>
 </div>
-<p class="note mt">Снимки сделаны в приложении с демонстрационными заметками; на части из них — предыдущая версия, оформление у вас может немного отличаться. В Dictum и Dictum Lite нет кнопок AI. Меню приложения — на русском, английском, немецком, испанском, французском и португальском.</p>
+<p class="note mt">Снимки сделаны в приложении с демонстрационными заметками. В Dictum и Dictum Lite нет кнопок AI. Меню приложения — на русском, английском, немецком, испанском, французском и португальском.</p>
 </div>
 </section>
 </main>

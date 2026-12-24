@@ -236,4 +236,4 @@ a[href^="mailto:"] { white-space: nowrap; }
   .doc table.stack td:first-child { font-weight: 600; }
   .doc table.stack td:first-child::before { content: none; }
 }
-.doc table + p { margin-top: 1em; }
+.table-wrap + p { margin-top: 1em; }

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dictum.privatedeskai.com/sitemap.xml

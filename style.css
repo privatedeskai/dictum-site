@@ -200,3 +200,31 @@ a.card h3 { color: var(--brand-ink); }
   table.stack td::before { content: attr(data-label) ": "; color: var(--muted); font-size: 14px; }
 }
 .doc table { min-width: 0; }
+
+/* 1.4.9 */
+.sr { position: absolute; left: -9999px; }
+.h3 { font-size: 20px; }
+.vicon { border-radius: 14px; margin-bottom: 12px; }
+.phone[src$=".webp"], .shot img[src$=".webp"] { border-radius: 14px; }
+.panel.noshot { grid-template-columns: minmax(0, 1fr); }
+.shot .phone { max-width: 420px; margin: 0 auto; }
+.feat { padding-left: 1.2em; }
+.feat li { margin-bottom: .5em; }
+.article { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; }
+.article-shot { position: sticky; top: 84px; }
+.lang { margin-left: auto; }
+.notice { background: var(--soft); border-radius: 14px; padding: 14px 16px; }
+h1 { overflow-wrap: break-word; }
+@media (max-width: 820px) {
+  .article { grid-template-columns: minmax(0, 1fr); }
+  .article-shot { position: static; width: 100%; max-width: 320px; margin: 0 auto; }
+}
+/* кнопки: белый текст на тёмной теме должен читаться */
+@media (prefers-color-scheme: dark) {
+  .btn-main, a.store:not([aria-disabled]), .tabs button[aria-selected="true"] { background: #1569e0; color: #fff; }
+  .btn-main:hover { background: #0b4fb3; }
+}
+.steps li::before { background: #c2500f; }
+.steps li.on::before { background: #1569e0; }
+a.store:not([aria-disabled]) small { color: #fff; }
+.hero .wrap.narrow { display: block; }

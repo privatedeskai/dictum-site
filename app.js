@@ -1,28 +1,6 @@
-// Ссылки на приложения в RuStore — единственное место, где их нужно вписать, когда приложения опубликуют.
-// Пустая строка — кнопка остаётся с подписью «Скоро в RuStore».
-var RUSTORE = {
-  free: "https://www.rustore.ru/catalog/app/app.dictum.offline",
-  lite: "https://www.rustore.ru/catalog/app/app.dictum.offline.lite",
-  ai: "https://www.rustore.ru/catalog/app/app.dictum.offline.ai"
-};
-
 document.documentElement.classList.remove("no-js");
 
 (function () {
-  // Кнопки RuStore
-  document.querySelectorAll("[data-store]").forEach(function (el) {
-    var url = RUSTORE[el.getAttribute("data-store")];
-    if (!url) return;
-    var a = document.createElement("a");
-    a.className = el.className;
-    a.href = url;
-    a.rel = "noopener";
-    a.innerHTML = el.innerHTML;
-    var small = a.querySelector("small");
-    if (small) small.textContent = "Открыть в RuStore";
-    el.replaceWith(a);
-  });
-
   // Меню на телефоне
   var btn = document.querySelector(".menu-btn");
   var nav = document.querySelector(".nav");

@@ -107,7 +107,7 @@ th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--li
 thead th { background: var(--soft); font-size: 15px; }
 tbody tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
 td.c, th.c { text-align: center; }
-.yes { color: #138a4b; font-weight: 700; }
+.yes { color: #0f7a41; font-weight: 700; }
 .no { color: var(--muted); }
 .price { font-size: 22px; font-weight: 700; }
 .cmd { font-weight: 600; white-space: nowrap; }
@@ -228,3 +228,12 @@ h1 { overflow-wrap: break-word; }
 .steps li.on::before { background: #1569e0; }
 a.store:not([aria-disabled]) small { color: #fff; }
 .hero .wrap.narrow { display: block; }
+/* приёмка ПР-5 */
+.doc ul + h2, .narrow ul + h2 { margin-top: 1.4em; }
+a[href^="mailto:"] { white-space: nowrap; }
+@media (max-width: 640px) {
+  table.stack td.empty { display: none; }
+  .doc table.stack td:first-child { font-weight: 600; }
+  .doc table.stack td:first-child::before { content: none; }
+}
+.doc table + p { margin-top: 1em; }
